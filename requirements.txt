@@ -3,3 +3,4 @@ openpyxl
 pdfplumber
 openpyxl==3.1.2
 pdfplumber==0.10.3
+pytesseract
